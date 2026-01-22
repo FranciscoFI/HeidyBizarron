@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heidy Bizarrón | Estimulación Funcional Temprana</title>
+  <meta name="description" content="Heidy Bizarrón – Estimulación Funcional Temprana método CIELET. Valoración de neurodesarrollo, perfil sensorial, rehabilitación y estimulación prenatal." />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      /* Colorimetría basada en el logo */
+      --pink: #f2b6d4;
+      --purple: #b9b3e6;
+      --green: #b9d8c2;
+      --yellow: #f6d58e;
+      --dark: #444;
+      --light: #ffffff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fafafa;
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--pink), var(--purple));
+      color: #333;
+      padding: 90px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 760px;
+      margin: 15px auto 0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      background: var(--green);
+      color: #333;
+      padding: 14px 32px;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover { background: var(--yellow); }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 2.3rem;
+      color: #666;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--light);
+      border-radius: 24px;
+      padding: 30px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover { transform: translateY(-6px); }
+
+    .card h3 {
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      margin-top: 12px;
+      font-weight: 700;
+      color: #6bb39b;
+    }
+
+    /* FAQ accordion */
+    .faq-item { border-bottom: 1px solid #eee; }
+
+    .faq-question {
+      padding: 18px;
+      cursor: pointer;
+      font-weight: 600;
+      position: relative;
+    }
+
+    .faq-question::after {
+      content: '+';
+      position: absolute;
+      right: 20px;
+      font-size: 22px;
+    }
+
+    .faq-item.active .faq-question::after { content: '-'; }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 18px;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 300px;
+      padding-bottom: 18px;
+    }
+
+    iframe {
+      width: 100%;
+      border-radius: 24px;
+      border: none;
+      height: 350px;
+    }
+
+    footer {
+      background: linear-gradient(135deg, var(--purple), var(--pink));
+      color: #333;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    footer a {
+      color: #333;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Heidy Bizarrón</h1>
+  <p>Estimulación Funcional Temprana · Método CIELET · Acompañamiento respetuoso al neurodesarrollo infantil</p>
+  <a href="https://wa.me/5213112628271" class="btn" target="_blank">Agendar cita por WhatsApp</a>
+</header>
+
+<section>
+  <div class="section-title">
+    <h2>Servicios</h2>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Valoración de Neurodesarrollo</h3>
+      <p>Aplicación de EDI (Evaluación del Desarrollo Infantil) para conocer el estado actual del desarrollo.</p>
+      <div class="price">MX$700</div>
+    </div>
+
+    <div class="card">
+      <h3>Sesión de Rehabilitación</h3>
+      <p>Sesiones terapéuticas personalizadas enfocadas en el desarrollo funcional.</p>
+      <div class="price">MX$500</div>
+    </div>
+
+    <div class="card">
+      <h3>Perfil Sensorial Winnie Dunn</h3>
+      <p>Aplicación del tamizaje de perfil sensorial para comprender la respuesta del niño al entorno.</p>
+      <div class="price">MX$1,200</div>
+    </div>
+
+    <div class="card">
+      <h3>Estimulación Funcional Temprana</h3>
+      <p>Sesión semanal grupal. Máximo 4 infantes por grupo.</p>
+      <div class="price">MX$350 por sesión</div>
+    </div>
+
+    <div class="card">
+      <h3>Protocolo Completo de Inmersión Sensorial</h3>
+      <p>Incluye aplicación de 2 perfiles sensoriales y acompañamiento especializado.</p>
+      <div class="price">MX$3,900</div>
+    </div>
+
+    <div class="card">
+      <h3>Asesoría de Porteo Ergonómico</h3>
+      <p>Asesoría práctica y acompañamiento para un porteo seguro y funcional.</p>
+      <div class="price">MX$400</div>
+    </div>
+
+    <div class="card">
+      <h3>Estimulación Prenatal</h3>
+      <p>Actividades dirigidas a fortalecer el vínculo y el desarrollo desde el embarazo.</p>
+      <div class="price">Consulta disponibilidad</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>Preguntas Frecuentes</h2>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">¿Desde qué edad se puede iniciar la estimulación?</div>
+    <div class="faq-answer"><p>Desde los primeros meses de vida, incluso desde el embarazo con estimulación prenatal.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">¿Las sesiones son personalizadas?</div>
+    <div class="faq-answer"><p>Sí, cada intervención se adapta a las necesidades individuales del infante.</p></div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">¿Se requiere diagnóstico previo?</div>
+    <div class="faq-answer"><p>No es necesario, la valoración inicial permite conocer el estado del desarrollo.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>Ubicación</h2>
+  </div>
+  <iframe src="https://www.google.com/maps?q=Tepic%2C%20Nayarit&output=embed"></iframe>
+</section>
+
+<footer>
+  <p>Heidy Bizarrón © 2026 · Estimulación Funcional Temprana</p>
+  <p>
+    <a href="https://www.facebook.com/AteMaIn/" target="_blank">Facebook</a> ·
+    <a href="https://www.instagram.com/heidy.bizarron.et/" target="_blank">Instagram</a>
+  </p>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq-question').forEach(q => {
+    q.addEventListener('click', () => {
+      q.parentElement.classList.toggle('active');
+    });
+  });
+</script>
+
+</body>
+</html>
